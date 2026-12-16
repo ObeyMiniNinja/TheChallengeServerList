@@ -3,7 +3,7 @@
     "id": "frame-trilogy",
     "title": "Frame Pack",
     "description": "All of The Frame Trilogy besides 1 Frame 2 Frame",
-    "pointsReward": 45,
+    "pointsReward": 30,
     "levels": [
       { "id": "lvl-1", "title": "3 Frame 4 Frame" },
       { "id": "lvl-2", "title": "5 Frame 6 Frame" },
@@ -15,7 +15,7 @@
     "id": "riot-pack",
     "title": "Riot Pack",
     "description": "The Riot Pack But Challenge Versions",
-    "pointsReward": 100,
+    "pointsReward": 75,
     "levels": [
       { "id": "lvl-1", "title": "Tartarus Challenge" },
       { "id": "lvl-2", "title": "Acheron Challenge" },
@@ -42,7 +42,7 @@
     "id": "apocalyptic-trilogy",
     "title": "Apocalyptic Trilogy",
     "description": "Challenges of The Apocalyptic Trilogy Pack",
-    "pointsReward": 50,
+    "pointsReward": 20,
     "levels": [
       { "id": "lvl-1", "title": "CaTaClYsM" },
       { "id": "lvl-2", "title": "AFTER math" },
@@ -53,7 +53,7 @@
     "id": "consistency-pack",
     "title": "Consistency Pack",
     "description": "Consistency Challenges",
-    "pointsReward": 75,
+    "pointsReward": 40,
     "levels": [
       { "id": "lvl-1", "title": "Weiner Challenge" },
       { "id": "lvl-2", "title": "easy consistency" },
@@ -64,7 +64,7 @@
     "id": "never-clear",
     "title": "Never Clear",
     "description": "You'll Never Clear..",
-    "pointsReward": 85,
+    "pointsReward": 50,
     "levels": [
       { "id": "lvl-1", "title": "Asa Never Clear" },
       { "id": "lvl-2", "title": "Pringle Never Clear" },
@@ -75,7 +75,7 @@
     "id": "v2-pack",
     "title": "Larp V2 Pack",
     "description": "version 2 of levels that arent even on the list or dont exist",
-    "pointsReward": 85,
+    "pointsReward": 100,
     "levels": [
       { "id": "lvl-1", "title": "Death Goner V2" },
       { "id": "lvl-2", "title": "badburd ass level v2" },
@@ -86,7 +86,7 @@
     "id": "og-pack",
     "title": "OG Pack",
     "description": "OG TCSL Levels",
-    "pointsReward": 45,
+    "pointsReward": 25,
     "levels": [
       { "id": "lvl-1", "title": "Heavenly Clicks" },
       { "id": "lvl-2", "title": "Idk a Challenge" },
@@ -116,35 +116,13 @@
       { "id": "lvl-2", "title": "Sh Challenge" },
       { "id": "lvl-3", "title": "The Tiny Fish" }
     ]
-                },
-    {
-    "id": "underrated-challenges-pack",
-    "title": "Underrated Pack",
-    "description": "Challenges that were once super underrated",
-    "pointsReward": 125,
-    "levels": [
-      { "id": "lvl-1", "title": "badburd ass level v2" },
-      { "id": "lvl-2", "title": "June Doom" },
-      { "id": "lvl-3", "title": "Comcok" },
-      { "id": "lvl-4", "title": "Fhyco" }
-    ]
+                }
             },      
-        {
-    "id": "random-challenges",
-    "title": "Unknown Challenges Pack",
-    "description": "Challenges that nobody knows",
-    "pointsReward": 30,
-    "levels": [
-      { "id": "lvl-1", "title": "Grief Memory" },
-      { "id": "lvl-2", "title": "ttalhcsj" },
-      { "id": "lvl-3", "title": "Cluttered" }
-    ]
-        },
                     {
     "id": "manks-but",
     "title": "Manks in different years",
     "description": "Manks but in..",
-    "pointsReward": 150,
+    "pointsReward": 90,
     "levels": [
       { "id": "lvl-1", "title": "manks but in 2011" },
       { "id": "lvl-2", "title": "Manks But In 2012" },
@@ -155,7 +133,7 @@
     "id": "2p-levels",
     "title": "OG 2P Challenges",
     "description": "First 3 2P Challenges",
-    "pointsReward": 75,
+    "pointsReward": 85,
     "levels": [
       { "id": "lvl-1", "title": "Polardual ig" },
       { "id": "lvl-2", "title": "When I Code On My Pendence" },
@@ -166,7 +144,7 @@
     "id": "Denouement-Levels",
     "title": "Denouement Challenges",
     "description": "Denouement Challenges",
-    "pointsReward": 75,
+    "pointsReward": 70,
     "levels": [
       { "id": "lvl-1", "title": "Kingerment" },
       { "id": "lvl-2", "title": "Challengement" },
@@ -177,7 +155,7 @@
     "id": "Nine-Circles",
     "title": "Circles Pack 1",
     "description": "Nine Circles Challenges",
-    "pointsReward": 175,
+    "pointsReward": 125,
     "levels": [
       { "id": "lvl-1", "title": "Wave Expert" },
       { "id": "lvl-2", "title": "Oiled Sigma Circle" },
@@ -191,7 +169,7 @@
     "id": "Nine-Circles-2",
     "title": "Circles Pack 2",
     "description": "Nine Circles Challenges",
-    "pointsReward": 250,
+    "pointsReward": 225,
     "levels": [
       { "id": "lvl-1", "title": "Headwave" },
       { "id": "lvl-2", "title": "Wave Expert" },
@@ -205,7 +183,7 @@
     "id": "Memory-Challenges",
     "title": "Memory Challenges",
     "description": "Memory",
-    "pointsReward": 60,
+    "pointsReward": 50,
     "levels": [
       { "id": "lvl-1", "title": "Black Shiper" },
       { "id": "lvl-2", "title": "Yang" },
@@ -220,7 +198,7 @@
     "id": "rubix-bud",
     "title": "Rubix Trilogy",
     "description": "Rubixs Old Challenges",
-    "pointsReward": 125,
+    "pointsReward": 115,
     "levels": [
       { "id": "lvl-1", "title": "3 Way" },
       { "id": "lvl-2", "title": "HEY DOOD" },
