@@ -15,7 +15,7 @@
     "id": "riot-pack",
     "title": "Riot Pack",
     "description": "The Riot Pack But Challenge Versions",
-    "pointsReward": 75,
+    "pointsReward": 40,
     "levels": [
       { "id": "lvl-1", "title": "Tartarus Challenge" },
       { "id": "lvl-2", "title": "Acheron Challenge" },
@@ -26,7 +26,7 @@
     "id": "single-gamemode-pack-1",
     "title": "Single Gamemode Pack I",
     "description": "Single gamemode gameplay",
-    "pointsReward": 300,
+    "pointsReward": 100,
     "levels": [
       { "id": "lvl-1", "title": "Every Sebastian" },
       { "id": "lvl-2", "title": "Silent Club" },
@@ -42,7 +42,7 @@
     "id": "apocalyptic-trilogy",
     "title": "Apocalyptic Trilogy",
     "description": "Challenges of The Apocalyptic Trilogy Pack",
-    "pointsReward": 20,
+    "pointsReward": 15,
     "levels": [
       { "id": "lvl-1", "title": "CaTaClYsM" },
       { "id": "lvl-2", "title": "AFTER math" },
@@ -53,7 +53,7 @@
     "id": "consistency-pack",
     "title": "Consistency Pack",
     "description": "Consistency Challenges",
-    "pointsReward": 40,
+    "pointsReward": 45,
     "levels": [
       { "id": "lvl-1", "title": "Weiner Challenge" },
       { "id": "lvl-2", "title": "easy consistency" },
@@ -86,7 +86,7 @@
     "id": "og-pack",
     "title": "OG Pack",
     "description": "OG TCSL Levels",
-    "pointsReward": 25,
+    "pointsReward": 10,
     "levels": [
       { "id": "lvl-1", "title": "Heavenly Clicks" },
       { "id": "lvl-2", "title": "Idk a Challenge" },
@@ -97,24 +97,24 @@
     "id": "top-1-pack-1",
     "title": "Top 1 Pack",
     "description": "Real Top Ones",
-    "pointsReward": 450,
+    "pointsReward": 100,
     "levels": [
       { "id": "lvl-1", "title": "Heavenly Clicks" },
       { "id": "lvl-2", "title": "Obey Challenge" },
-      { "id": "lvl-3", "title": "Tim Cheese Challenge" },
-      { "id": "lvl-4", "title": "Purgatori Buffed" },
-      { "id": "lvl-5", "title": "Divorce Papers" }
+      { "id": "lvl-3", "title": "Purgatori Buffed" },
+      { "id": "lvl-4", "title": "Divorce Papers" }
     ]
                                     },
                 {
     "id": "larp-top-1-pack-1",
     "title": "Larp Top 1 Pack",
     "description": "Top Ones that werent actually top one",
-    "pointsReward": 200,
+    "pointsReward": 90,
     "levels": [
       { "id": "lvl-1", "title": "Chipz Ahoy" },
       { "id": "lvl-2", "title": "Sh Challenge" },
-      { "id": "lvl-3", "title": "The Tiny Fish" }
+      { "id": "lvl-3", "title": "Tim Cheese Challenge" },
+      { "id": "lvl-4", "title": "The Tiny Fish" }
     ]
                 }
             },      
@@ -122,7 +122,7 @@
     "id": "manks-but",
     "title": "Manks in different years",
     "description": "Manks but in..",
-    "pointsReward": 90,
+    "pointsReward": 50,
     "levels": [
       { "id": "lvl-1", "title": "manks but in 2011" },
       { "id": "lvl-2", "title": "Manks But In 2012" },
@@ -133,7 +133,7 @@
     "id": "2p-levels",
     "title": "OG 2P Challenges",
     "description": "First 3 2P Challenges",
-    "pointsReward": 85,
+    "pointsReward": 45,
     "levels": [
       { "id": "lvl-1", "title": "Polardual ig" },
       { "id": "lvl-2", "title": "When I Code On My Pendence" },
@@ -144,7 +144,7 @@
     "id": "Denouement-Levels",
     "title": "Denouement Challenges",
     "description": "Denouement Challenges",
-    "pointsReward": 70,
+    "pointsReward": 30,
     "levels": [
       { "id": "lvl-1", "title": "Kingerment" },
       { "id": "lvl-2", "title": "Challengement" },
@@ -169,7 +169,7 @@
     "id": "Nine-Circles-2",
     "title": "Circles Pack 2",
     "description": "Nine Circles Challenges",
-    "pointsReward": 225,
+    "pointsReward": 150,
     "levels": [
       { "id": "lvl-1", "title": "Headwave" },
       { "id": "lvl-2", "title": "Wave Expert" },
@@ -183,7 +183,7 @@
     "id": "Memory-Challenges",
     "title": "Memory Challenges",
     "description": "Memory",
-    "pointsReward": 50,
+    "pointsReward": 40,
     "levels": [
       { "id": "lvl-1", "title": "Black Shiper" },
       { "id": "lvl-2", "title": "Yang" },
@@ -198,11 +198,22 @@
     "id": "rubix-bud",
     "title": "Rubix Trilogy",
     "description": "Rubixs Old Challenges",
-    "pointsReward": 115,
+    "pointsReward": 90,
     "levels": [
       { "id": "lvl-1", "title": "3 Way" },
       { "id": "lvl-2", "title": "HEY DOOD" },
       { "id": "lvl-3", "title": "Obeyicular Torsion" }
+    ]
+                        },
+            {
+    "id": "cube-pack",
+    "title": "Cube Pack",
+    "description": "Only Cube",
+    "pointsReward": 115,
+    "levels": [
+      { "id": "lvl-1", "title": "Every Sebastian" },
+      { "id": "lvl-2", "title": "Verdant" },
+      { "id": "lvl-3", "title": "Shit Stomper" }
     ]
   }
 ]
