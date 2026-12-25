@@ -213,6 +213,16 @@
       { "id": "lvl-1", "title": "Every Sebastian" },
       { "id": "lvl-2", "title": "Verdant" },
       { "id": "lvl-3", "title": "Shit Stomper" }
+    ],
+                            {
+    "id": "hotdoggs-og-trilogy",
+    "title": "Hotdoggs Pack",
+    "description": "Only Cube",
+    "pointsReward": 90,
+    "levels": [
+      { "id": "lvl-1", "title": "Hyper Active" },
+      { "id": "lvl-2", "title": "Tim Cheese Challenge" },
+      { "id": "lvl-3", "title": "Purgatori Buffed" }
     ]
   }
 ]
