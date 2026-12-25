@@ -24,7 +24,13 @@
             "user": "Obey",
             "link": "https://youtu.be/1nDJ5BiNQSM",
             "percent": 100,
-            "hz": 301
+            "hz": 300
+                },
+                               {
+            "user": "NotChipz",
+            "link": "https://youtu.be/XF6_DJajmqw?si=cA5OioMFKTWqnYiW",
+            "percent": 100,
+            "hz": 480
                 }
     ]
 }
