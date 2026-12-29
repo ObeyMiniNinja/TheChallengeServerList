@@ -19,6 +19,12 @@
             "link": "https://www.youtube.com/watch?v=7ekozXIN3rs",
             "percent": 100,
             "hz": 480
-        }
+        },
+                {
+            "user": "Isaac",
+            "link": "https://youtu.be/IOmquW8vTNA",
+            "percent": 100,
+            "hz": 240
+            }
     ]
 }
