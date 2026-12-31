@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "password": "Free To Copy",
     "records": [
+                        {
+            "user": "AndyTheApple",
+            "link": "https://youtu.be/fyObBDVn9zI?si=tw8lq5EMJxbQ_fpH",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
