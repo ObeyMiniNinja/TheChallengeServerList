@@ -160,8 +160,7 @@
       { "id": "lvl-2", "title": "Oiled Sigma Circle" },
       { "id": "lvl-3", "title": "Ring Worm" },
       { "id": "lvl-4", "title": "Toilet Paper Circles" },
-      { "id": "lvl-5", "title": "Sonic Wavenge" },
-      { "id": "lvl-6", "title": "Neon Wave" }
+      { "id": "lvl-5", "title": "Sonic Wavenge" }
     ]
                                             },
         {
@@ -170,8 +169,8 @@
     "description": "Nine Circles Challenges",
     "pointsReward": 150,
     "levels": [
-      { "id": "lvl-1", "title": "Headwave" },
-      { "id": "lvl-2", "title": "Wave Expert" },
+      { "id": "lvl-1", "title": "Neon Wave" },
+      { "id": "lvl-2", "title": "Headwave" },
       { "id": "lvl-3", "title": "TUNG" },
       { "id": "lvl-4", "title": "Spider Circles" },
       { "id": "lvl-5", "title": "Just A Dream" },
