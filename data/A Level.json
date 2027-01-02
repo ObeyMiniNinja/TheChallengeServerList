@@ -2,17 +2,29 @@
     "id": 148638980,
     "name": "A Level",
     "author": "AndyTheApple",
-    "creators": ["Andy, Parker"],
-    "verifier": "Obey",
-    "verification": "https://www.youtube.com/watch?v=0-gfRnerKTY",
+    "creators": ["Andy, Parker/FreeWillSquid"],
+    "verifier": "AndyTheApple",
+    "verification": "https://youtu.be/bJsU7ENqzJ8?si=NYuFVkfvn2p-fodC",
     "percentToQualify": "100",
     "password": "Free To Copy",
     "records": [
+                                                                                      {
+            "user": "Obey",
+            "link": "https://www.youtube.com/watch?v=0-gfRnerKTY",
+            "percent": 100,
+            "hz": 600
+                      },
                                                                               {
             "user": "rubiks",
             "link": "https://medal.tv/games/geometry-dash/clips/nKKVnUahKADmhmTfS?invite=cr-MSx4aGUsMTY3NjA5MzQ0",
             "percent": 100,
             "hz": 600
+                      },
+                                                                                      {
+            "user": "NotChipz",
+            "link": "https://youtu.be/EQjdghoWqmM?si=59a7P9dqCLPYA9v-",
+            "percent": 100,
+            "hz": 480
                       }
     ]
 }
